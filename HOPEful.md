@@ -32,3 +32,5 @@ cubeEntity -> addComponent(phongMaterial) ;
 
 // That's all, folks!
 ```
+
+We will see later how the frame graph works and how to set up a new project.  :sweat_smile:
